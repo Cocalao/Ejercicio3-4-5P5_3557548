@@ -1,0 +1,58 @@
+﻿@page
+@model RutasRazorEilincita.Pages.Clientes.IndexModel
+@{
+}
+<nav aria-label="breadcrumb">
+
+    <ol class="breadcrumb">
+
+        <li class="breadcrumb-item active"
+            aria-current="page">
+
+            Clientes
+
+        </li>
+
+    </ol>
+
+</nav>
+
+<div class="alert alert-primary" role="alert">
+
+    <h1>Lista de Clientes</h1>
+
+</div>
+
+<table class="table table-bordered table-hover">
+
+    <thead class="thead-dark">
+
+        <tr>
+            <th>#</th>
+            <th>Nombre del Cliente</th>
+        </tr>
+
+    </thead>
+
+    <tbody>
+
+        @{
+            int contador = 1;
+        }
+
+        @foreach (var cliente in Model.Clientes)
+        {
+            <tr>
+
+                <td>@contador</td>
+
+                <td>@cliente</td>
+
+            </tr>
+
+            contador++;
+        }
+
+    </tbody>
+
+</table>
